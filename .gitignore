@@ -1,0 +1,9 @@
+src/config.php
+vendor/
+*.env
+/.vscode/
+/.idea/
+node_modules/
+composer.lock
+/.DS_Store
+
